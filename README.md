@@ -19,9 +19,11 @@ signal definitions: six public-track definitions (including unavailable hiring)
 and five licensed definitions. GLEIF and Census are context-only. Missing data
 stays missing. Public coverage is not coverage of a company's full finances.
 
-## Local setup
+## Local development
 
-Use Python 3.12 and Node 22. From `backend`, create a virtual environment and run:
+Requirements: Python 3.12 and Node 22.
+
+From `backend`, create a virtual environment and run:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -44,7 +46,7 @@ sessions require `COOKIE_AUTH=true`, exact origins, and production HTTPS. There 
 no automatic refresh token. Cross-site cookies on Vercel/Render require browser
 verification; prefer same-site custom domains before enabling.
 
-## Tests and scans
+## Testing
 
 ```sh
 # backend
